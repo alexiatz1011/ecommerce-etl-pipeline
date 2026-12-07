@@ -10,7 +10,7 @@ The pipeline performs data extraction, cleaning, transformation, loading and val
 
 ## 2. Dataset
 
-**Source:** Online Retail II Dataset (Kaggle)
+**Source:** [Online Retail Dataset - Kaggle](https://www.kaggle.com/datasets/lakshmi25npathi/online-retail-dataset)
 
 - Original format: Excel (.xlsx)
 - Period: December 2009 - December 2011

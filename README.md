@@ -2,13 +2,13 @@
 
 **Author:** Alexia Tzaka  
 
-## 1. Project Overview
+##  Project Overview
 
 This project implements an automated ETL pipeline to process online retail transactions and load them into a PostgreSQL data warehouse using a Star Schema.
 
 The pipeline performs data extraction, cleaning, transformation, loading and validation.
 
-## 2. Dataset
+##  Dataset
 
 **Source:** [Online Retail Dataset - Kaggle](https://www.kaggle.com/datasets/lakshmi25npathi/online-retail-dataset)
 
@@ -21,7 +21,7 @@ The two Excel worksheets are combined into a single CSV file for efficient proce
 
 The dataset must be downloaded separately and is not included in this repository.
 
-## 3. Technologies
+##  Technologies
 
 - Python
 - Pandas
@@ -32,7 +32,7 @@ The dataset must be downloaded separately and is not included in this repository
 - JupyterLab
 - Git & GitHub
 
-## 4. ETL Architecture
+##  ETL Architecture
 
 ![ETL Pipeline Flowchart](documentation/etl_flow.png)
 
@@ -47,7 +47,7 @@ The pipeline follows these stages:
 
 The pipeline is orchestrated by `main.py`.
 
-## 5. Data Cleaning
+##  Data Cleaning
 
 The following rules were applied:
 
@@ -73,7 +73,7 @@ The following rules were applied:
 
 Detailed cleaning rules are available in [cleaning_rules.md](documentation/cleaning_rules.md).
 
-## 6. Data Warehouse
+##  Data Warehouse
 
 The PostgreSQL data warehouse uses a Star Schema.
 
@@ -89,7 +89,7 @@ Missing Customer IDs are associated with a dedicated Unknown Customer dimension 
 
 The database schema is defined in `sql_scripts/create_tables.sql`.
 
-## 7. Installation
+##  Installation
 
 ### Prerequisites
 
@@ -141,7 +141,7 @@ The PostgreSQL password is requested securely during execution using `getpass()`
 
 If your database configuration differs, update the connection settings in `main.py`.
 
-## 8. Run the Pipeline
+## Run the Pipeline
 
 From the project root directory, execute:
 
@@ -162,7 +162,7 @@ The pipeline automatically:
 
 If the original Excel file changes, the existing CSV must be regenerated before running the pipeline.
 
-## 9. Data Validation
+## Data Validation
 
 The following checks were completed:
 
@@ -183,7 +183,7 @@ The following checks were completed:
 
 A minor discrepancy was observed. Rounding is a possible explanation, but the exact cause has not been confirmed.
 
-## 10. SQL Analysis
+## SQL Analysis
 
 Three analytical SQL queries are provided:
 
@@ -196,7 +196,7 @@ SQL files:
 - `sql_scripts/create_tables.sql`
 - `sql_scripts/validation_queries.sql`
 
-## 11. Project Structure
+## Project Structure
 
 ```text
 ecommerce-etl-pipeline/
@@ -231,7 +231,7 @@ ecommerce-etl-pipeline/
 └── .gitignore
 ```
 
-## 12. Project Limitations
+## Project Limitations
 
 - The source dataset is static.
 - Full Refresh was selected because the dataset is static and lacks a unique transaction-line identifier.

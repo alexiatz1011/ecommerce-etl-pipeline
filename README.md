@@ -234,7 +234,7 @@ ecommerce-etl-pipeline/
 ## 12. Project Limitations
 
 - The source dataset is static.
-- Full Refresh is used instead of Incremental Loading.
+- Full Refresh was selected because the dataset is static and lacks a unique transaction-line identifier.
 - Exact duplicate removal is based on an assumption.
 - Product descriptions are standardized using the most frequent description per StockCode and have not been individually validated.
 - Missing Customer IDs are mapped to an Unknown Customer dimension record.

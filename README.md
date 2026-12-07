@@ -1,7 +1,6 @@
 # E-commerce Sales Analysis | ETL Pipeline
 
 **Author:** Alexia Tzaka  
-**Program:** Big Blue Data Academy - Data Engineering
 
 ## 1. Project Overview
 
